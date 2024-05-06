@@ -1,0 +1,21 @@
+product_id,product_name,category,brand,unit_price,cost_price
+P001,Wireless Headphones,Electronics,AudioTech,89.99,28.0
+P002,USB-C Hub 7-Port,Electronics,ConnectPro,34.99,9.0
+P003,Laptop Stand Aluminium,Electronics,DeskMate,49.99,14.0
+P004,Mechanical Keyboard,Electronics,TypeMaster,129.99,42.0
+P005,4K Webcam,Electronics,VisionTech,79.99,24.0
+P006,Running Jacket,Clothing,SportWear,59.99,18.0
+P007,Slim Fit Chinos,Clothing,UrbanStyle,44.99,12.0
+P008,Cotton T-Shirt 3-Pack,Clothing,BasicCo,24.99,7.0
+P009,Winter Parka,Clothing,NordStyle,119.99,38.0
+P010,Coffee Maker Pro,Home & Kitchen,BrewMaster,79.99,22.0
+P011,Air Fryer XL,Home & Kitchen,CookEasy,99.99,30.0
+P012,Blender 1200W,Home & Kitchen,NutriBlend,59.99,17.0
+P013,Yoga Mat Premium,Sports,ZenFit,29.99,8.0
+P014,Resistance Band Set,Sports,PowerUp,18.99,5.0
+P015,Stainless Water Bottle,Sports,HydroLife,24.99,6.0
+P016,Face Serum Vitamin C,Beauty,GlowLab,45.99,10.0
+P017,SPF50 Moisturiser,Beauty,SkinFirst,32.99,8.0
+P018,Python for Data Analysis,Books,OReilly,42.99,12.0
+P019,Atomic Habits,Books,Penguin,16.99,4.0
+P020,LEGO Architecture Set,Toys,LEGO,54.99,20.0
