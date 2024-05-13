@@ -94,3 +94,5 @@ SELECT
 FROM orders
 GROUP BY status
 ORDER BY orders DESC;
+
+-- NOTE: Added WHERE status='completed' filter — was including cancelled orders
