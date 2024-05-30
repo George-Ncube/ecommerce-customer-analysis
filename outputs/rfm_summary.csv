@@ -1,0 +1,10 @@
+segment,customers,avg_recency,avg_frequency,avg_spend,total_revenue
+Potential Loyalists,137,58.0,3.8,511.1,70015.5
+Champions,93,17.7,4.8,613.8,57084.2
+At Risk,117,113.2,3.8,446.8,52280.8
+Lost,180,246.6,1.4,193.4,34810.4
+Needs Attention,113,118.9,1.7,205.2,23187.3
+Promising,91,57.6,1.8,247.4,22509.6
+Loyal,63,17.9,3.1,344.2,21684.8
+Cannot Lose,46,202.5,3.4,426.0,19595.6
+Recent,73,15.5,1.8,232.4,16964.1
